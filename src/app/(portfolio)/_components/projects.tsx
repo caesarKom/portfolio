@@ -109,6 +109,14 @@ export const Projects = ({
 
 const projectsList = [
   {
+    title: "Speech Recognition App",
+    category: "AI & Audio Processing",
+    description: "Advanced voice recognition and audio processing tool built in Python, saving recordings to temp_input.wav for seamless transcription and commands.",
+    tags: ["Python", "Speech Recognition", "Audio Processing", "AI"],
+    githubUrl: "https://github.com/caesarKom/agent-ai",
+    liveUrl: "#",
+  },
+  {
     title: "E-Commerce Platform",
     category: "Full Stack",
     description: "A full-featured online store with Stripe payment gateway, product filtering, user authentication, and admin dashboard.",
@@ -137,14 +145,6 @@ const projectsList = [
     category: "Cloud & Monitoring",
     description: "Internal analytics and monitoring dashboard for tracking server performance, CI/CD pipeline statuses, and cloud resource usage.",
     tags: ["Next.js", "Docker", "AWS", "Tailwind CSS"],
-    githubUrl: "https://github.com/caesarKom",
-    liveUrl: "#",
-  },
-  {
-    title: "Portfolio & Blog",
-    category: "Frontend",
-    description: "Modern, blazing-fast personal portfolio and developer blog featuring dark mode, animations, and MDX support.",
-    tags: ["Next.js", "Framer Motion", "Tailwind CSS", "MDX"],
     githubUrl: "https://github.com/caesarKom",
     liveUrl: "#",
   },

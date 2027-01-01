@@ -42,9 +42,12 @@ export const Header = () => {
         <div className="flex justify-between items-center">
           <motion.div
             whileHover={{ scale: 1.05 }}
-            className="text-2xl font-bold bg-gradient-to-r from-indigo-600 to-indigo-500 bg-clip-text text-transparent"
+            className="text-2xl font-bold bg-gradient-to-r from-indigo-600 to-indigo-500 bg-clip-text text-transparent flex items-center gap-2"
           >
-            Cezary
+            <span>Cezary</span>
+            <span className="text-xs px-2 py-1 rounded-md bg-indigo-100 dark:bg-gray-800 text-indigo-700 dark:text-indigo-300 font-semibold uppercase tracking-wider">
+              WebDeveloper
+            </span>
           </motion.div>
           <div className="flex items-center space-x-6">
             <div className="hidden md:flex space-x-8">

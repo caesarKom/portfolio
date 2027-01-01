@@ -17,7 +17,7 @@ export const Hero: React.FC = () => (
       className="max-w-4xl mx-auto"
     >
       <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-blue-600 via-blue-700 to-cyan-600 dark:from-indigo-400 dark:via-blue-300 dark:to-cyan-300 bg-clip-text text-transparent">
-        Full Stack Developer
+        Full Stack & Polyglot Developer
       </h1>
       <motion.p
         initial={{ opacity: 0, y: 20 }}
@@ -25,7 +25,7 @@ export const Hero: React.FC = () => (
         transition={{ duration: 0.6, delay: 0.5 }}
         className="text-xl md:text-2xl text-blue-800 dark:text-gray-300 mb-8 leading-relaxed"
       >
-        Crafting innovative digital experiences through thoughtful design and cutting‑edge technology.
+        Passionate about systems programming in C/C++/C#, backend intelligence with Python, and cutting-edge web development.
       </motion.p>
       <motion.div
         initial={{ opacity: 0, y: 20 }}
