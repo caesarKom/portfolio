@@ -1,6 +1,13 @@
 import { Variants, motion } from "framer-motion"
 import { Globe, Server, Database, Cloud } from "lucide-react"
 
+interface SkillItem {
+  name: string
+  icon: React.ReactNode
+  techs: string[]
+  levels?: Record<string, number>
+}
+
 export const Skills = ({
   containerVariants,
   itemVariants,
@@ -8,6 +15,7 @@ export const Skills = ({
   containerVariants: Variants
   itemVariants: Variants
 }) => {
+
   return (
     <motion.section
       id="skills"
@@ -90,7 +98,7 @@ export const Skills = ({
   )
 }
 
-const skills = [
+const skills: SkillItem[] = [
   {
     name: "Frontend",
     icon: <Globe className="w-6 h-6" />,
