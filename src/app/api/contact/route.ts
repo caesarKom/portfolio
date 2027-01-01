@@ -22,14 +22,14 @@ export async function POST(request: NextRequest) {
       )
     }
 
-    // Configure nodemailer
+    // Configure nodemailer using environment variables
     const transporter = nodemailer.createTransport({
-      host: "mail.iscode.eu",
-      port: 587, // or 465 for SSL
+      host: process.env.SMTP_HOST || "mail.iscode.eu",
+      port: Number(process.env.SMTP_PORT) || 587,
       secure: false, // true for 465, false for other ports
       auth: {
-        user: "crash@iscode.eu",
-        pass: "crash220873",
+        user: process.env.SMTP_USER,
+        pass: process.env.SMTP_PASS,
       },
       tls: {
         rejectUnauthorized: false, // Accept self-signed certificates if needed
@@ -38,8 +38,8 @@ export async function POST(request: NextRequest) {
 
     // Email content
     const mailOptions = {
-      from: "crash@iscode.eu",
-      to: "crash@iscode.eu", // Your email where you want to receive messages
+      from: process.env.SMTP_USER || "crash@iscode.eu",
+      to: process.env.SMTP_USER || "crash@iscode.eu", // Your email where you want to receive messages
       subject: `Portfolio Contact: Message from ${name}`,
       html: `
         <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px; background-color: #f8fafc; border-radius: 10px;">

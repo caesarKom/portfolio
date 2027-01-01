@@ -6,6 +6,7 @@ import { Header } from "./_components/header"
 import { Hero } from "./_components/hero"
 import { About } from "./_components/about"
 import { Skills } from "./_components/skills"
+import { Projects } from "./_components/projects"
 import { Footer } from "./_components/footer"
 
 const containerVariants = {
@@ -79,7 +80,7 @@ const PortfolioPage = () => {
   }
 
   return (
-    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-blue-100 to-cyan-100">
+    <div className="min-h-screen bg-gradient-to-br from-blue-50 via-blue-100 to-cyan-100 dark:from-gray-950 dark:via-gray-900 dark:to-gray-950 text-gray-900 dark:text-gray-100 transition-colors duration-300">
       <Header />
 
       <Hero />
@@ -94,6 +95,11 @@ const PortfolioPage = () => {
         containerVariants={containerVariants}
       />
 
+      <Projects
+        itemVariants={itemVariants}
+        containerVariants={containerVariants}
+      />
+
       {/* Contact Section */}
       <motion.section
         id="contact"
@@ -101,12 +107,12 @@ const PortfolioPage = () => {
         initial="hidden"
         whileInView="visible"
         viewport={{ once: true, amount: 0.3 }}
-        className="py-20 bg-white/50 backdrop-blur-sm"
+        className="py-20 bg-white/50 dark:bg-gray-900/60 backdrop-blur-sm transition-colors duration-300"
       >
         <div className="container mx-auto px-6">
           <motion.h2
             variants={itemVariants}
-            className="text-4xl md:text-5xl font-bold text-center mb-16 text-blue-800"
+            className="text-4xl md:text-5xl font-bold text-center mb-16 text-blue-800 dark:text-indigo-400"
           >
             Let&apos;s Work Together
           </motion.h2>
@@ -121,7 +127,7 @@ const PortfolioPage = () => {
                     onChange={handleChange}
                     placeholder="Your Name"
                     required
-                    className="w-full px-4 py-3 rounded-lg border border-blue-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all duration-300 bg-white/70 backdrop-blur-sm"
+                    className="w-full px-4 py-3 rounded-lg border border-blue-200 dark:border-gray-700 focus:border-blue-500 dark:focus:border-indigo-400 focus:ring-2 focus:ring-blue-200 dark:focus:ring-indigo-900 outline-none transition-all duration-300 bg-white/70 dark:bg-gray-800/80 text-gray-900 dark:text-gray-100 backdrop-blur-sm"
                   />
                 </motion.div>
                 <motion.div whileFocus={{ scale: 1.02 }}>
@@ -132,7 +138,7 @@ const PortfolioPage = () => {
                     onChange={handleChange}
                     placeholder="Your Email"
                     required
-                    className="w-full px-4 py-3 rounded-lg border border-blue-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all duration-300 bg-white/70 backdrop-blur-sm"
+                    className="w-full px-4 py-3 rounded-lg border border-blue-200 dark:border-gray-700 focus:border-blue-500 dark:focus:border-indigo-400 focus:ring-2 focus:ring-blue-200 dark:focus:ring-indigo-900 outline-none transition-all duration-300 bg-white/70 dark:bg-gray-800/80 text-gray-900 dark:text-gray-100 backdrop-blur-sm"
                   />
                 </motion.div>
               </div>
@@ -144,7 +150,7 @@ const PortfolioPage = () => {
                   placeholder="Your Message"
                   rows={6}
                   required
-                  className="w-full px-4 py-3 rounded-lg border border-blue-200 focus:border-blue-500 focus:ring-2 focus:ring-blue-200 outline-none transition-all duration-300 bg-white/70 backdrop-blur-sm resize-none"
+                  className="w-full px-4 py-3 rounded-lg border border-blue-200 dark:border-gray-700 focus:border-blue-500 dark:focus:border-indigo-400 focus:ring-2 focus:ring-blue-200 dark:focus:ring-indigo-900 outline-none transition-all duration-300 bg-white/70 dark:bg-gray-800/80 text-gray-900 dark:text-gray-100 backdrop-blur-sm resize-none"
                 />
               </motion.div>
               <motion.button
@@ -152,7 +158,7 @@ const PortfolioPage = () => {
                 disabled={isSubmitting}
                 whileHover={{ scale: 1.05 }}
                 whileTap={{ scale: 0.95 }}
-                className="w-full py-4 bg-gradient-to-r from-blue-600 to-cyan-600 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
+                className="w-full py-4 bg-gradient-to-r from-blue-600 to-cyan-600 dark:from-indigo-600 dark:to-cyan-600 text-white font-semibold rounded-lg shadow-lg hover:shadow-xl transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed cursor-pointer"
               >
                 {isSubmitting ? "Sending..." : "Send Message"}
               </motion.button>
@@ -162,7 +168,7 @@ const PortfolioPage = () => {
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="mt-6 p-4 bg-green-100 border border-green-400 text-green-700 rounded-lg text-center"
+                className="mt-6 p-4 bg-green-100 dark:bg-green-900/40 border border-green-400 dark:border-green-600 text-green-700 dark:text-green-300 rounded-lg text-center"
               >
                 Message sent successfully! I&apos;ll get back to you soon.
               </motion.div>
@@ -172,7 +178,7 @@ const PortfolioPage = () => {
               <motion.div
                 initial={{ opacity: 0, y: 20 }}
                 animate={{ opacity: 1, y: 0 }}
-                className="mt-6 p-4 bg-red-100 border border-red-400 text-red-700 rounded-lg text-center"
+                className="mt-6 p-4 bg-red-100 dark:bg-red-900/40 border border-red-400 dark:border-red-600 text-red-700 dark:text-red-300 rounded-lg text-center"
               >
                 Something went wrong. Please try again.
               </motion.div>
