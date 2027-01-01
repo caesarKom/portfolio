@@ -33,7 +33,7 @@ export const Projects = ({
 
         {/* Projects Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-          {projectsList.map((project, index) => (
+          {projectsList.map((project) => (
             <motion.div
               key={project.title}
               variants={itemVariants}
